@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(180deg,rgb(24, 114, 114),rgb(122, 149, 149));
+}
+.header{
+    width: 100%;
+    height: 80px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    border-bottom: 2px solid rgb(183, 179, 179);
+    box-shadow: 0 5px 8px rgb(205, 202, 202);
+}
+.header h2{
+    color: aliceblue;
+}
+.header button{
+    background-color: aliceblue;
+    color: rgb(13, 103, 103);
+    font-weight: bold;
+    border:2px solid aliceblue;
+    border-radius: 5px;
+    padding: 5px;
+    transition: all ease-in 0.3ms;
+    cursor: pointer;
+}
+.header button:active{
+    scale:0.9;
+}
+.card-container{
+    width: 90%;
+    height: 70%;
+    margin:45px 65px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(216, 218, 218);
+    gap: 1.2em;
+}
+.card-container .card{
+    width: 22%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    text-align: justify;
+    line-height: 18px;
+     background:linear-gradient(360deg,rgb(24, 114, 114),rgb(162, 183, 183));
+    border: 2px solid rgb(2, 112, 112);
+    border-radius: 5px;
+    transition: all ease-in 300ms;
+    gap: 1.2em;
+}
+.card-container .card:hover{
+    transform: translateY(-10px);
+    background-color:rgb(233, 245, 245) ;
+}
+.card-container .card img{
+    width: 100%;
+    height: 60%;
+    overflow: hidden;
+    object-fit: cover;
+}
+.card-container .card h3{
+   color: rgb(216, 220, 224);
+   padding-top: 5px;
+}
+.card-container .card p{
+    color: aliceblue;
+    padding: 6px;
+    font-size: small;
+}
